@@ -1,0 +1,53 @@
+Which command can you enter to display duplicate IP addresses that the DHCP server assigns?
+
+A. show ip dhcp server statistics
+B. show ip dhcp binding 10.0.2.12
+C. show ip dhcp conflict 10.0.2.12
+D. show ip dhcp database 10.0.2.12
+
+C
+
+
+Which two tasks does the Dynamic Host Configuration Protocol perform? (Choose two.)
+
+a. Perform host discovery used DHCPDISCOVER message
+b. Configure IP address parameters from DHCP server to a host 
+c. Provide an easy management of layer 3 devices
+d. Monitor IP performance using the DHCP server
+e. Set the IP gateway to be used by the network
+f. Assign and renew IP address from the default pool
+
+BF
+
+
+In the following command, what does the IP address 10.10.10.254 refer to? 
+Router#config t 
+Router(config)#interface fa0/0
+Router(config-if)#ip helper-address 10.10.10.254
+
+a. IP address of the next hop on the path to the DHCP server
+b. IP address of the egress interface on the router
+c. . IP address of the ingress interface on the router
+d. IP address of the DHCP server 
+
+D
+
+
+Where does the configuration reside when a helper address is configured to support DHCP ?
+
+A. on the router closest to the server.
+B.  on every router along the path.
+C. on the router closest to the client.
+D. on the switch trunk interface.
+
+C
+
+What is the default lease time for a DHCP binding?
+
+A. 24 hours 
+B. 36 hours
+C. 48 hours
+D. 12 hours
+
+A
+

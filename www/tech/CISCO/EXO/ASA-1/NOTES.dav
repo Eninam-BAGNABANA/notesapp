@@ -1,0 +1,12 @@
+L étudiant ne touche pas à la configuration de ISP et INTERNET
+
+ISP(config)#enable secret exolabpass
+INTERNET(config)#enable secret exolabpass
+
+ISP(config)#line console 0
+ISP(config-line)#password exolabpass
+ISP(config-line)#login
+
+INTERNET(config)#line console 0
+INTERNET(config-line)#password exolabpass
+INTERNET(config-line)#login

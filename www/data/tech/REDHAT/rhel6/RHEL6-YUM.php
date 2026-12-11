@@ -1,0 +1,1 @@
+<font color="blue">/etc/yum.repos.d/rhel-source.repo</font> default yum repositories file We can create others in the same directory in this form

@@ -1,0 +1,1 @@
+<font color="blue">[root@linux ~]# whoami</font> Show Currrent user<br><br>

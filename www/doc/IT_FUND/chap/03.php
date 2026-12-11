@@ -1,0 +1,5 @@
+<h1>Web Browsers</h1>
+
+Most of you may have heard about the Google Chrome browser, Opera, the Mozilla Firefox and the likes of it. But hardly anyone of you may have heardabout the infamous and the dark Tor Browser. So, what exactly is it? Its not famous among people who are happy with their day-to-day chores.
+Tor Browser is an open source browser which was built especially for anonymity. Anything you do using the Tor Browser stays anonymous. In fact, itactually it bounces off your ip address through several servers over the world before reaching the particular spot you searched for.
+First of all, tor browser is not user-friendly. If you are thinking of using it as a daily-usage browser, then you probably should stick to Mozilla Firefox(andNOT CHROME). The main reason for that is because tor is slow. WAIT! Thats not the only reason. Actually, the main reason is that its highly volatile. Yes.

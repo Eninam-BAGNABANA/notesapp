@@ -1,0 +1,47 @@
+Which of the following is the name of the firewalling service as implemented in the Linux kernel?
+a. iptables
+b. firewalld
+c. netfilter
+d. firewall-mod
+
+C. Netfilter is the name of the firewall implementation in the Linux kernel. Different toolsets exist to manage netfilter firewalls. Iptables has been the default management interface for a long time, and in Red Hat Enterprise Linux 7, firewalld was added as an alternative solution to manage firewalls.
+
+
+Which of the following is not an advantage of Firewalld?
+
+a. Rules can be modified through dbus.
+b. It has an easy-to-use command-line interface.
+c. It has an easy-to-use graphical interface.
+d. It can be used to manage the iptables service.
+
+ D. Firewalld and iptables are mutually exclusive.
+
+
+Which command enables you to list all available Firewalld services?
+a. firewall-cmd --list-services
+b. firewall-cmd --list-all
+c. firewall-cmd --get-services
+d. firewall-cmd --show-services
+
+C. The firewall-cmd --get-services command shows all services that are available in firewalld.
+
+
+What is the name of the GUI tool that enables you to easily manage Firewalld configurations?
+a. system-config-firewall
+b. firewall-gtk
+c. firewall-config
+d. firewall-gui
+
+ C. The name of the GUI tool that can be used to manage firewall configurations is firewall-config.
+
+
+Which zone should you use for an interface that is on a network where you need minimal firewall protection because every other computer on that same network is trusted?
+a. Trusted
+b. Home
+c. Work
+d. Private
+
+
+A. The trusted zone is provided for interfaces that need minimal protection.
+
+

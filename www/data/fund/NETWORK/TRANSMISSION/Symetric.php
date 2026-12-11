@@ -1,0 +1,2 @@
+Débit symétrique vs. débit asymétrique ?
+On parle de débit symétrique lorsque le débit montant (upload) est égal au débit descendant (download). A l’inverse, le débit est asymétrique lorsqu’ils ne sont pas égaux. Toutefois, l’asymétrie s’observe généralement dans un seul sens : un débit descendant supérieur au débit montant.

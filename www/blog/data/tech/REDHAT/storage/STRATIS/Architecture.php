@@ -1,0 +1,6 @@
+<h3>Stratis Architecture</h3>
+
+<p>The lowest layer in the Stratis architecture is the pool. From a functional perspective, the Stratis pool is comparable to an LVM volume group. A pool represents all the available storage and consists of one or more storage devices, which in a Stratis environment are referred to as <font color="red">blockdev</font>. These block devices may not be thin provisioned at the underlying hardware level. Stratis creates a <font color="blue">/dev/stratis/<i>poolname</i></font> directory for each pool.</p>
+
+
+<p>From the Stratis pool, XFS file systems are created.<font color="brown"> Note that Stratis only works with XFS, and the XFS file system it uses is integrated with the Stratis volume</font>. When creating a file system, no size is specified, and each file system can grow up to the size of all the available storage space in the pool. Stratis file systems are always thin provisioned. The thin volume automatically grows as more data is added to the file system.</p>

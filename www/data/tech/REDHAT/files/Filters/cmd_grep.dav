@@ -1,0 +1,5 @@
+Examples
+
+[root@lab ~]# grep b.s /etc/passwd        : Only one any character between b and s
+[root@lab ~]# grep -nv bash /etc/passwd   : Combination betwwen n (numerote) and v (inverse pattern filter)
+[root@lab ~]# grep ^test$ file            : Line contains only the pattern ("test")

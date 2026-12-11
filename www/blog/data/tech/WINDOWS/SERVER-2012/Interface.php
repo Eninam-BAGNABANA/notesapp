@@ -1,0 +1,24 @@
+Liberté dans le choix de l'interface
+ServerCoreoffredesavantagesentermesdesécuritéetdeperformances.Maisdanslepassé,vousdeviezvousdéciderpouruncamp:sivousinstalliezServerCore,vousétiezplongé"danslenoir",avecpourseuleinterfacelalignedecommande.WindowsServer2012changetoutcela.maintenant,vousavezlechoix.
+
+
+
+PourconvertiruneinstallationWindowsServer2012R2ServerCoreàl'optionGUI(Graphicaluserinterface)complète,utilisezcettecommandeWindowsPowerShell:
+Install-WindowsFeatureServer-Gui-Mgmt-Infra, Server-Gui-Shell –Restart
+
+
+Pour convertir une installation complète du serveur GUI sur Server Core, utilisez cette commande:
+Uninstall-WindowsFeatureServer-Gui-Mgmt-Infra, Server-Gui-Shell –Restart
+
+
+
+SivousavezsélectionnéServerCorelorsdel'installation,vouspouvezeffectuerlestâchesdepost-installationàpartirdelalignedecommande.
+Exigences minimales:
+Renommez l'ordinateur
+Rejoignez le domaine
+Utilisez la commande Netdom.exe.
+
+
+Conversion de GUI vers le Core
+C'estuneaméliorationmajeuredansServer2012etServer2012R2surServer2008R2.
+Auparavant,vouspouviezuniquementpasserdeServerCoreàGUIeneffectuantuneréinstallation.Server2012R2vouspermetdeconvertirentrel'interfacegraphiqueetServerCoreselonlesbesoins.Laconversionvouspermetlafacilitédeconfigurationàl'aidedel'interfacegraphique,puisvouspermetdeconserverlesressourcessystèmeenconvertissantàServerCore.

@@ -1,0 +1,6 @@
+RB
+
+router bgp 400
+neighbor 10.0.0.9 remote-as 200
+network 10.0.0.8 mask 255.255.255.252
+network 25.34.56.0 mask 255.255.255.0

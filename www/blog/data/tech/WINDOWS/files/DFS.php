@@ -1,0 +1,5 @@
+
+
+<p>Les grandes organisations qui ont de nombreuses succursales doivent souvent partager des fichiers ou collaborer entre ces emplacements. DFS peut aider à reproduire des fichiers entre des succursales ou d’une succursale à une plate-forme centrale. Avoir des fichiers dans plusieurs succursales profite également aux utilisateurs qui se déplacent d’une succursale à l’autre. Les changements que les utilisateurs font à leurs fichiers dans une succursale sont répliqués vers d’autres succursales. </p>
+
+<p>Remarque : Ce scénario n’est recommandé que si les utilisateurs peuvent s’accommoder de certaines incohérences de fichiers, car les modifications sont répliquées à travers les serveurs des succursales. Notez également que DFS ne réplique un fichier qu’après sa fermeture. Par conséquent, DFS n’est pas recommandé pour la réplication des fichiers de base de données ou pour tout fichier maintenu ouvert pendant de longues périodes de temps. </p>

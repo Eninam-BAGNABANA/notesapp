@@ -1,0 +1,1 @@
+La swap sous linux est souvent assimilée à celle de windows (la mémoire virtuelle). Sous windows il est conseillé de mettre entre 1,5 et 2 fois la taille de la ram, car en cas de plantage beaucoup d'infos qui sont dans la ram sont aussi copié dans cette mémoire.

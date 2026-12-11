@@ -1,0 +1,1 @@
+<hr><?php  include ($dbrh."tshoot/reset-root-password.php");  ?>

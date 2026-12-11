@@ -1,0 +1,13 @@
+
+adduser Command 
+
+Syntax
+[root@lab ~]# adduser user_name options
+
+
+Options
+-------------------------------------------------------------------------------------------
+-c (--comment) comment                   : Comment on user , Generally used for Full name 
+-e (--expiredate) YYYY-MM-DD             : User Account Disabling Date 
+-p (--password) encrypted-password       : User password 
+-s (--shell) shell                       : User Default Shell  

@@ -1,0 +1,3 @@
+<h1>Chapter 06: DevSecOps</h1>
+
+DevOps has played an integral role in the digital transformation of organizations around the world by helping software engineersand operations teams work faster and more efficiently. But, with the ever-changing landscape of business, security has become aconcern. And so, we at Microsoft have partnered with GitHub to offer a new set of DevSecOps tools to counter these threats andallow practices to shift-left to continue working smoothly and productively.

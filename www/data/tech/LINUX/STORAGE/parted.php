@@ -1,0 +1,1 @@
+<text ID="cmd">  # parted -s /dev/sdX resize partition_number first_sector last_sector</text>

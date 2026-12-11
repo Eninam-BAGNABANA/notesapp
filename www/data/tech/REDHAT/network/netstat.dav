@@ -1,0 +1,5 @@
+Netstat
+
+options
+n  no DNS resolution
+p  show connections ports

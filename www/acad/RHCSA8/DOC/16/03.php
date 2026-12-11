@@ -1,0 +1,5 @@
+<h3>UPGRADING THE LINUX KERNEL</h3>
+
+<p>From time to time, you need to upgrade the Linux kernel. When you upgrade the Linux kernel, a new version of the kernel is installed and used as the default kernel. The old version of the kernel file will still be available, though. This ensures that your computer can still boot if in the new kernel nonsupported functionality is included. To install a new version of the kernel, you can use the command <font color="blue">yum upgrade kernel</font>. The <font color="blue">yum install kernel</font> command also works. Both commands install the new kernel beside the old kernel.</p>
+
+<p>The kernel files for the last four kernels that you have installed on your server will be kept in the /boot directory. The GRUB 2 boot loader automatically picks up all kernels that it finds in this directory. This allows you to select an older kernel version while booting, which is useful if the newly installed kernel doesn’t boot correctly.</p>

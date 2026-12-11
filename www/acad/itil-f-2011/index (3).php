@@ -1,0 +1,33 @@
+<?PHP
+include ("/xampp/htdocs/web/pro/model/vars-site.php");   //FILES HEADERS
+include ($site."/model/class-page.php");
+$e=new page();
+$e-> phead();
+$e-> pbody2("itil.jpg","ITIL FOUNDATION 2011");
+//include ("view/page/top.php");
+//include ("view/page/top2-rhcsa.php");
+include ("view/menu/menu-principal.php");
+?>
+
+<TABLE WIDTH="100%" >
+<TR>
+<TD valign="top" >
+<?PHP include ("chap/chapters.php"); ?>
+</TD>
+<TD valign="top">
+<font size="5">
+<?PHP 
+
+if(isset($_GET['page']))
+{include($_GET['page'].'.php');}
+else
+	//{include ("courses/rhcsa/chapters.php");}
+ 
+ ?>
+</font>
+</TD>
+<TD></TD>
+<TD><TABLE WIDTH="20%" align="center" >
+<TR><TD></TD></TR>
+</TABLE></TD>
+</TR>

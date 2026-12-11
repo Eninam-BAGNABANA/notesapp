@@ -1,0 +1,3 @@
+[root@redhat user1]# lvremove /dev/mapper/STORE-SPACE
+Do you really want to remove active logical volume STORE/SPACE? [y/n]: y
+  Logical volume "SPACE" successfully removed

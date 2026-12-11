@@ -1,0 +1,37 @@
+[root@redhat ~]# mount /dev/sdf1 /mnt/  Mount partition in a Directory<br>
+[root@redhat ~]# mkdir /HDD2<br>
+[root@redhat ~]# umount /mnt/<br>
+[root@redhat ~]# mount /dev/sdf1 /HDD2/<br>
+[root@redhat ~]# cp dav.java /HDD2/<br>
+[root@redhat ~]# vi /etc/fstab<br>
+[root@redhat ~]# cat /etc/fstab<br>
+<img src="/DATA/OS/redhat/storage/fstab-01.jpg"><br><br>
+
+
+
+
+[root@redhat ~]# mkfs.xfs /dev/MON-VOLUME/LOG-VOL<br>
+[root@redhat ~]# mount /dev/MON-VOLUME/LOG-VOL /HDD-VOL/<br>
+<hr>
+
+
+
+
+<hr>
+<font color="blue">[root@redhat ~]# fdisk /dev/sdf</font>  Create a partition<br>
+<font color="blue">[root@redhat ~]# mkfs -t ext4 /dev/sdf1</font>  Format partition in ext4<br>
+[root@redhat ~]# mount /dev/sdf1 /mnt/  Mount partition in a Directory<br>
+[root@redhat ~]# mkdir /HDD2<br>
+[root@redhat ~]# umount /mnt/<br>
+[root@redhat ~]# mount /dev/sdf1 /HDD2/<br>
+[root@redhat ~]# cp dav.java /HDD2/<br>
+[root@redhat ~]# vi /etc/fstab<br>
+[root@redhat ~]# cat /etc/fstab<br>
+<img src="/DATA/OS/redhat/storage/fstab-01.jpg"><br><br>
+
+[root@redhat ~]# mkfs.xfs /dev/sdg1<br>
+[root@redhat ~]# mkfs.ext4 /dev/sdg2<br>
+[root@redhat ~]# mkfs.xfs /dev/MON-VOLUME/LOG-VOL<br>
+[root@redhat ~]# mount /dev/MON-VOLUME/LOG-VOL /HDD-VOL/<br>
+<hr>
+

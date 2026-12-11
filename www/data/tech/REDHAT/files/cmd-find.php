@@ -1,0 +1,2 @@
+-type f : files finding<br>
+-mtime +n : Vieux de n jours par rapoort a la derniere date de modification<br>

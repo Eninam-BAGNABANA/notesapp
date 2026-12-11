@@ -1,0 +1,16 @@
+uname
+
+Options
+------------------------------------------------
+-a	--all	                All information
+-s	--kernel-name	        Kernel name
+-n	--node-name	            Network node name
+-r	--kernel-release	    Kernel release
+-v	--kernel-version	    Kernel version
+-m	--machine	            Machine hardware name
+-p	--processor	            Processor type or unknown
+-i	--hardware-platform	    Hardware platform or unknown
+-o	--operating-system	    Operating system
+	--help	                Help information
+	--version	            Version information
+

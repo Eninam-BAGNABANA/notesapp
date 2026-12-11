@@ -1,0 +1,1 @@
+The <a target="_blank" href="/DAT/TECH/LINUX/CMD/uname.dav" >uname</a> command displays system information. 

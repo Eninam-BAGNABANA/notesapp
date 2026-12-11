@@ -1,0 +1,1 @@
+Si un hôte se trouve dans 2 réseaux différents de la table de routage On choisit la route du réseau qui a le masque le plus grand ou le préfixe le plus long

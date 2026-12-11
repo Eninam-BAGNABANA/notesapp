@@ -1,0 +1,2 @@
+<h3>Virtual consoles</h3>
+With a graphical environment running, access a text login prompt on a virtual console by holding Ctrl+Alt and pressing a function key (F2 through F6). Press Ctrl+Alt+F1 to return to the first virtual console and the graphical desktop

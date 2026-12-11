@@ -1,0 +1,12 @@
+<li> Sur Server1.lab.tg Ajouter une seconde carte reseau (VMnet 3)
+	<?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>
+
+<li> Adresser statiquement la nouvelle carte reseau par l'adresse 192.168.50.50
+	<?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>
+
+
+<li> Sur Server1.lab.tg Ajouter dans le ficher /etc/hosts les adresses des machines Desktop1.lab.tg , Server1.lab.tg et Desktop2.lab.tg<br>
+	<?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>
+
+<li> Toujours sur Server1.lab.tg  tester la connectivite avec Desktop1.lab.tg puis avec Desktop2.lab.tg
+	<?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>

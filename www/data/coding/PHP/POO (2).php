@@ -1,0 +1,1 @@
+PHP a principalement tiré son modèle objet du langage Java.

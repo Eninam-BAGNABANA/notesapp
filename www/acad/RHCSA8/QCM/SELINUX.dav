@@ -1,0 +1,39 @@
+Which of the following is not a valid SELinux mode?
+a. Enforcing
+b. Permissive
+c. Disabled
+d. Enabled
+
+D. Enabled is not a valid mode that can be set using setenforce or the /etc/sysconfig/selinux configuration file.
+
+
+
+Which of the following commands enable you to see the current SELinux mode? (Choose two.)
+a. sestatus
+b. lsmode
+c. semode
+d. getenforce
+
+A and D. The getenforce command is used to request the current SELinux mode. The sestatus command can be used also. It shows the current mode, and some additional security-related information as well.
+
+
+To which of the following can SELinux security not be applied?
+a. Users.
+b. Files.
+c. Ports.
+d. It can be applied to all of the above.
+
+D. SELinux security can be applied to users, files, and ports.
+
+
+Which command-line switch is used with many commands to display SELinux-related information?
+a. -S
+b. -X
+c. -Z
+d. -D
+
+C. The -Z option displays SELinux-related information and can be used with many commands.
+
+
+
+

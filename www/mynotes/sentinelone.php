@@ -1,0 +1,1 @@
+# sentinelctl control upgrade SentinelAgent_linux.deb

@@ -1,0 +1,10 @@
+
+Which logging command can enable administrators to correlate syslog messages with millisecond precision?
+
+a. service timestamps log datetime msec 
+b. logging buffered 4
+c. logging host 10.2.0.21
+d. no logging console
+e. no logging monitor
+
+A

@@ -1,0 +1,28 @@
+<VirtualHost *:443>
+ServerName www.apache.lab
+ServerAlias apache.lab
+DocumentRoot /DATA/WEB/Apache
+
+#SSL Configuration for https
+SSLEngine on
+SSLCertificateFile /etc/pki/tls/certs/apache.crt
+SSLCertificateKeyFile /etc/pki/tls/private/apache.key
+
+
+# USE PHP-FPM
+<Proxy "unix:/var/run/php-fpm/php-fpm.sock|fcgi://php-fpm">
+       # we must declare a parameter in here (doesn't matter which) or
+       # it'll not register the proxy ahead of time
+
+       ProxySet disablereuse=off
+
+       # Note: If you configure php-fpm to use the "pm = ondemand"
+       #then use "ProxySet disablereuse=on"
+</Proxy>
+
+     <FilesMatch \.php$>
+           SetHandler proxy:fcgi://php-fpm
+     </FilesMatch>
+
+
+</VirtualHost>

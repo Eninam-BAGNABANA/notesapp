@@ -1,0 +1,6 @@
+<b>TLS contre SSL</b><br>
+TLS est plus efficace et sécurisé que SSL car il dispose d'une authentification de message plus puissante, d'une génération de clé-matériel et d'autres algorithmes de cryptage. Par exemple, TLS prend en charge les clés pré-partagées, les mots de passe distants sécurisés, les clés à courbe elliptique et Kerberos, contrairement à SSL. TLS et SSL ne sont pas interopérables, mais TLS offre une compatibilité ascendante pour les appareils plus anciens utilisant encore SSL.<br><br>
+
+La spécification du protocole TLS définit deux couches. Le protocole d'enregistrement TLS assure la sécurité de la connexion et le protocole d'établissement de liaison TLS permet au client et au serveur de s'authentifier et de négocier des clés de sécurité avant la transmission des données.<br><br>
+
+La prise de contact TLS est un processus en plusieurs étapes. Une prise de contact TLS de base implique que le client et le serveur envoient des messages «bonjour», ainsi que l’échange de clés, un message chiffré et un message de fin. Le processus en plusieurs étapes rend TLS suffisamment flexible pour pouvoir être utilisé dans différentes applications, car le format et l’ordre d’échange peuvent être modifiés.<br><br>

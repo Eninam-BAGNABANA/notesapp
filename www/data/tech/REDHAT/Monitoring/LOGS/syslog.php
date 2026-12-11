@@ -1,0 +1,1 @@
+<img src="/DATA/OS/redhat/Monitoring/LOGS/syslog-1.jpg"><br><br>

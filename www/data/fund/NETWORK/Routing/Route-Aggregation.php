@@ -1,0 +1,2 @@
+<h3>route-aggregation</h3>
+route-aggregation is the process of grouping a large address space into a single address prefix. Instead of announcing more specific individual routes, the aggregate route is advertised. Thanks to this technique the size of the global routing table is reduced.

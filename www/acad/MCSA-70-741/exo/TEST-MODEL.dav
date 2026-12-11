@@ -1,0 +1,21 @@
+<h3>Quizz</h3>
+
+<?php  $i=0; ?>
+<h4>Question <?php $i++; echo "$i"   ?></h4>
+<h4>Question <?php $i++; echo "$i"   ?></h4>
+<h4>Question <?php $i++; echo "$i"   ?></h4>
+<h4>Question <?php $i++; echo "$i"   ?></h4>
+<h4>Question <?php $i++; echo "$i"   ?></h4>
+<h4>Question <?php $i++; echo "$i"   ?></h4>
+
+
+<hr><hr>
+<a target="_blank" href ="&mode=on">+ </a>Correction<BR>
+
+<br><br>
+
+----------------------------------------------------------
+A- <br>
+B- <br>
+C- <br>
+D- <br><br>

@@ -1,0 +1,1 @@
+<a href="javascript.php?page=notes/javascript/ajax">AJAX</a>

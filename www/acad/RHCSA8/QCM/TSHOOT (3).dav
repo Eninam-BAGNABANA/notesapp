@@ -1,0 +1,19 @@
+Which of the following comes first in the Red Hat Enterprise Linux 8 boot procedure?
+a. Systemd
+b. Kernel
+c. GRUB 2
+d. Initramfs
+
+
+C. During the boot procedure, the GRUB 2 boot loader gets loaded first. From here, the kernel with the associated initramfs is loaded. Once that has completed, systemd can be loaded.
+
+
+ You have just entered a kernel argument on the GRUB 2 boot prompt. Pressing which key(s) enables you to start with this boot argument?
+a. ZZ
+b. Ctrl-X
+c. Esc
+d. Enter
+
+
+B. The Ctrl-X key sequence leaves the GRUB 2 shell and continues booting.
+

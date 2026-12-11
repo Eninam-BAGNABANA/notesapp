@@ -1,0 +1,1 @@
+<?php  include ($fsrootnotes."windows/install/cpu.php");  ?>

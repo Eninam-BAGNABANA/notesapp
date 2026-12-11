@@ -1,0 +1,1 @@
+<?PHP  include ("front/page/home.php"); ?>

@@ -1,0 +1,16 @@
+ Which line should every Bash shell script start with?
+a. /bin/bash
+b. #!/bin/bash
+c. !#/bin/bash
+d. !/bin/bash
+
+B. The first line of a Bash shell script contains the shebang, which defines the subshell that should be used for executing the script code.
+
+
+What is used to close an if loop?
+a. end
+b. exit
+c. stop
+d. fi
+
+D. A conditional loop that is started with if is closed with fi.

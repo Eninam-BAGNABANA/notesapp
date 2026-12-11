@@ -1,0 +1,12 @@
+La plus grande cascade de la sous-région, ce n'est plus Yikpa, mais Souroukou, dans Djarkpanga
+J'y suis finalement allé. Aujourd'hui. C'est loin. C'est à 60 km au sud-ouest de Bassar, mais on met 1h30 pour y arriver, tellement la route est difficile. Ayant quitté Elavagnon ce matin, la première difficulté était d'affronter la route Sokodé Bassar. Là aussi, une mauvaise route.
+Comme presque partout au nord du Togo, pour visiter ce genre de lieu, il faut voir le chef, qui doit procéder à un rituel. Ce qui est bien dans ces lieux éloignés, personne ne te connait, même si tu vires le masque. Donc j'ai mis genou à terre au calme et le vieux à parlé aux génies. 
+Il faut une vingtaine de minutes à partir du village pour arriver à la cascade. Le sentier est bien entretenu, peu accidenté.
+On est saisi par la hauteur de la chute d'eau. 200m à vue d'œil. Les photos ne rendent pas toujours la perspective. Mais je confirme, elle est de loin plus haute que celle de Yikpa. Moins puissante, moins de débit, mais plus haute, et très belle. La piscine aussi est belle, avec des poissons. J'ai regretté de ne pas avoir pris mon masque de plongée.
+Comme vous le voyez, on s'est amusés à monter sur les rochers. L'eau est pure, douce et fraîche. C'est une vraie merveille de la nature. Dieu est grand.
+Cette cascade souffre de quelques lacunes. Elle est saisonnière. Je me suis précipité pour la visiter car dès janvier, l'eau ne tombe plus. Ensuite, elle est vraiment éloignée. C'est un déplacement d'une journée à programmer. Envisager dormir à bassar. Et comme je l'ai dit, la route est difficile, prévoir une 4x4. Mais si vous réunissez ces conditions, allez vite à Djarkpanga, dans le village de Souroukou, juste après Boulohou. Et vous ne le regretterez pas.
+Sur je chemin de retour, le fleuve Mo offre ses belles couleur,s roches blanches creusées par une eau émeraude. Si vous avez le temps, une baignade vous revigorera.
+Arrivés à Bassar, si vous ne mangez pas foufou, c'est que vous êtes né un 30 février.
+Bon, allez visiter cette cascade et vendez votre pays. On n'en a qu'un seul d'ailleurs. 
+Merci au maire de Mo1 pour sa disponibilité. Merci à toi, Aboulaye de la mairie, pour m'avoir accompagné. Vous pouvez l'appeler pour tout renseignement. (+22891784808). Merci au chef de Souroukou et ses sujets. 
+Gerry.

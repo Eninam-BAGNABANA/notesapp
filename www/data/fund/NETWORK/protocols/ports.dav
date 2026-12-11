@@ -1,0 +1,40 @@
+
+
+TCP<br>
+Telnet 23<br>
+SMTP 25<br>
+HTTP 80<br>
+FTP 20, 21<br>
+DNS 53<br>
+HTTPS 443<br>
+SSH 22<br>
+POP3 110<br>
+NTP 123<br>
+IMAP4 143<br><br>
+
+
+UDP<br>
+SNMP 161<br>
+TFTP 69<br>
+BooTPS/DHCP 67<br>
+DNS 53<br>
+
+
+
+
+161 SNMP Agent<br>
+162 SNMP Manager<br>
+
+
+TCP<br>
+
+
+NTP 123<br><br>
+
+UDP<br>
+SNMP 161<br>
+TFTP 69<br>
+BooTPS/DHCP 67<br>
+
+161 SNMP Agent<br>
+162 SNMP Manager<br>

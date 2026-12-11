@@ -1,0 +1,1 @@
+Chapter 6 Configuring the X Window System, Localization, and Printing 

@@ -1,0 +1,80 @@
+*
+{
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: teal;
+}
+
+
+
+
+.commande{
+    float: left;
+    width: 80%;
+    background-color:turquoise;
+    margin-left: 10%;
+    margin-top: 30px;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0px black;
+    padding-top: 1%;
+    padding-bottom: 2%;
+}
+
+
+.imprime{
+    float: right;
+    width: 20%;
+    height: 20px;
+    margin-right: 25%;
+    margin-top: 2%;
+}
+
+.precedent{
+    float: left;
+    width: 20%;
+    height: 50px;
+    margin-left: 30%;
+    margin-top: 2%;
+
+}
+
+.formulaire{
+position: absolute;
+margin: auto;
+
+top: 40%;
+bottom: 40%;
+
+left: 200px;
+right: 200px;
+
+border-radius: 20px;
+box-shadow: 6px 6px 0px black;
+padding-top: 5%;
+padding-bottom: 2%;
+background-color:turquoise;
+}
+
+.styled {
+    border: 0;
+    line-height: 2.5;
+    padding: 0 20px;
+    font-size: 1rem;
+    text-align: center;
+    color:black;
+    
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 6px 6px 0px black;
+}
+
+.styled:hover {
+    background-color: turquoise;
+}
+
+.styled:active {
+    box-shadow: inset -2px -2px 3px rgba(255, 255, 255, .6),
+                inset 2px 2px 3px rgba(0, 0, 0, .6);
+}

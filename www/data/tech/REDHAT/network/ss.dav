@@ -1,0 +1,7 @@
+ss Command
+
+
+Options
+-t Show TCP Sockets
+-a Show all listening and established sockets
+-l Only Listening Sockets

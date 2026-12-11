@@ -1,0 +1,2 @@
+[root@redhat user1]# vgremove STORE
+  Volume group "STORE" successfully removed

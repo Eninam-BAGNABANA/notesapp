@@ -1,0 +1,2 @@
+<h3>File Transfer Protocol (FTP)</h3>
+<p>File Transfer Protocol (FTP) actually lets us transfer files, and it can accomplish this between any two machines using it. But FTP isn’t just a protocol; it’s also a program. Operating as a protocol, FTP is used by applications</p>

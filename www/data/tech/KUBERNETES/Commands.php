@@ -1,0 +1,1 @@
+<text ID="cmd"># kubectl get pod jump-pod -o yaml</text>

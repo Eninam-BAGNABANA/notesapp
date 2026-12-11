@@ -1,0 +1,6 @@
+Options
+-------------------------------------------------
+-h nom_du_serveur
+-u user_name
+-p                             Password
+-e "MySQL_console_command"

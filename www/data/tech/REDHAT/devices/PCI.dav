@@ -1,0 +1,3 @@
+PCI
+devices can be either a component attached to the motherboard, like a disk controller, or an
+expansion card fitted into a PCI slot, like an external graphics card.

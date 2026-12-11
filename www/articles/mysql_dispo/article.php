@@ -1,0 +1,1 @@
+<?php include ("front/PAGE/article.php"); ?>

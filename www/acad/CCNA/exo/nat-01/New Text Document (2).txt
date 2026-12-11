@@ -1,0 +1,9 @@
+INTERNET(config)#line console 0
+INTERNET(config-line)#password ccnacisco
+INTERNET(config-line)#login
+INTERNET(config)#enable secret ciscoccna
+
+LOCAL(config)#enable secret lab
+LOCAL(config)#line console 0
+LOCAL(config-line)#password lab
+LOCAL(config-line)#login

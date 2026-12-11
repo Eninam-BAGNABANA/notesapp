@@ -1,0 +1,3 @@
+<h3>Azure Active Directory Premium</h3>
+
+<p>AD Azure est une solution de cloud complète pour la gestion des identités et des accès qui combine les services d’annuaire, la gouvernance des identités avancées et la gestion des accès aux applications. De plus, il fournit une plate-forme riche basée sur les standards pour les développeurs. Il présente une instance d’Active Directory dans le nuage que vous pouvez utiliser pour permettre l’accès aux ressources sur place et sur le cloud. </p>

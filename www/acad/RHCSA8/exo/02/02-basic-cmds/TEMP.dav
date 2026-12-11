@@ -1,0 +1,61 @@
+[root@rhgui1 LOME]# zip ARCH1 RAPPORT1 RAPPORT2
+  adding: RAPPORT1 (stored 0%)
+  adding: RAPPORT2 (stored 0%)
+
+[root@rhgui1 LOME]# tar -cvf ARCH2 RAPPORT1 RAPPORT2
+RAPPORT1
+RAPPORT2
+
+
+[root@rhgui1 LOME]# unzip ARCH1.zip
+Archive:  ARCH1.zip
+replace RAPPORT1? [y]es, [n]o, [A]ll, [N]one, [r]ename: r
+new name: RP1
+ extracting: RP1
+replace RAPPORT2? [y]es, [n]o, [A]ll, [N]one, [r]ename: r
+new name: RP2
+ extracting: RP2
+[root@rhgui1 LOME]# ls -la
+total 16
+drwxr-xr-x. 2 root root   100 Jul  7 14:34 .
+drwxr-xr-x. 5 root root    47 Jul  7 13:55 ..
+-rw-r--r--. 1 root root   310 Jul  7 14:28 ARCH1.zip
+-rw-r--r--. 1 root root 10240 Jul  7 14:31 ARCH2
+-rw-r--r--. 1 root root     0 Jul  7 14:23 R1
+-rw-r--r--. 1 root root     0 Jul  7 14:23 RAPPORT1
+-rw-r--r--. 1 root root     0 Jul  7 14:23 RAPPORT2
+-rw-r--r--. 1 root root     0 Jul  7 14:23 RP1
+-rw-r--r--. 1 root root     0 Jul  7 14:23 RP2
+
+
+[root@rhgui1 LOME]# mkdir ARCH1
+[root@rhgui1 LOME]# unzip ARCH1.zip ARCH1
+Archive:  ARCH1.zip
+caution: filename not matched:  ARCH1
+[root@rhgui1 LOME]# cd ARCH1/
+[root@rhgui1 ARCH1]# unzip ../ARCH1.zip
+Archive:  ../ARCH1.zip
+ extracting: RAPPORT1
+ extracting: RAPPORT2
+[root@rhgui1 ARCH1]# ls
+RAPPORT1  RAPPORT2
+[root@rhgui1 ARCH1]#
+
+[root@rhgui1 LOME]# mkdir ARCH2
+mkdir: cannot create directory ‘ARCH2’: File exists
+[root@rhgui1 LOME]# mkdir ARCH2D
+[root@rhgui1 LOME]# tar -xvf ARCH2 ARCH2D
+tar: ARCH2D: Not found in archive
+tar: Exiting with failure status due to previous errors
+[root@rhgui1 LOME]# cd ARCH2D
+[root@rhgui1 ARCH2D]# tar -xvf ../ARCH2
+RAPPORT1
+RAPPORT2
+[root@rhgui1 ARCH2D]# ls
+RAPPORT1  RAPPORT2
+[root@rhgui1 ARCH2D]#
+
+<li><?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>
+<li><?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>
+<li><?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>
+<li><?php   if ($mode=="on") { echo'<br>  <font color="blue"></font><br><br>';     }   ?>

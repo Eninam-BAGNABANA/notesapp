@@ -1,0 +1,1 @@
+La distance administrative est le premier critère qu'utilise un routeur pour déterminer quel protocole de routage à utiliser si deux protocoles fournissent des informations de routage pour la même destination. La distance administrative mesure la fiabilité de la source des informations de routage.

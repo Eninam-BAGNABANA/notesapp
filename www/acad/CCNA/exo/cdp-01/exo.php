@@ -1,0 +1,7 @@
+Switch#sh cdp neighbors 
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+Switch       Fas 0/1          159            S       2960        Fas 0/1
+Switch       Fas 0/2          164            S       2960        Fas 0/1
+Router       Fas 0/4          132            R       C1841       Fas 0/0
